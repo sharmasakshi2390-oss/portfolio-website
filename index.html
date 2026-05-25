@@ -1,165 +1,697 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Sakshi Sharma Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+body{font-family:'Segoe UI',sans-serif;margin:0;background:#f4f6fb;color:#333}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 60px;background:#fff}
+nav ul{display:flex;gap:25px;list-style:none}
+
+.hero{display:flex;justify-content:space-between;align-items:center;padding:80px 60px}
+.hero h1{font-size:48px}
+.hero h3{color:#6c63ff}
+
+
+.btn{padding:12px 20px;border-radius:8px;border:none;cursor:pointer}
+.primary{background:#6c63ff;color:#fff}
+.outline{border:2px solid #6c63ff;color:#6c63ff;background:none}
+
+.circle{width:220px;height:220px;border-radius:50%;background:#ff914d;border:6px solid #6c63ff;display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff}
+
+.section{padding:60px}
+
+/* SKILLS */
+.skill{margin-bottom:15px}
+.bar{height:8px;background:#e0e0e0;border-radius:10px}
+.bar-fill{height:100%;background:#6c63ff;border-radius:10px}
+
+/* PROJECTS */
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project-card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 10px 20px rgba(0,0,0,0.08)}
+.project-top{padding:40px;text-align:center;color:#fff;font-weight:600}
+.project-body{padding:20px}
+.tag{font-size:12px;color:#6c63ff;font-weight:600}
+.desc{font-size:13px;color:#666;margin:10px 0}
+.chips span{background:#eef2ff;padding:5px 10px;border-radius:15px;font-size:12px;margin-right:5px}
+
+.filter{border:1px solid #6c63ff;padding:8px 18px;border-radius:20px;margin:5px;color:#6c63ff}
+</style>
 </head>
 
 <body>
 
-    <!-- HEADER -->
-    <header>
-        <h1>Sakshi Sharma</h1>
-        <p>Full Stack Developer (Learning)</p>
-    </header>
+<nav>
+<h2>Sakshi Sharma</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
 
-    <!-- NAVIGATION -->
-    <nav>
-        <a href="#about">About</a> |
-        <a href="#skills">Skills</a> |
-        <a href="#projects">Projects</a> |
-        <a href="#education">Education</a> |
-        <a href="#contact">Contact</a>
-    </nav>
+<section id="home"></section>
+<section id="about"></section>
+<section id="skills"></section>
+<section id="projects"></section>
+<section id="contact"></section>
 
-    <hr>
+<!-- HERO -->
+<section class="hero">
+<div>
+<p>👋 Hello, I'm</p>
+<h1>Sakshi Sharma</h1>
+<h3>Front-End Developer</h3>
+<p>I create clean modern websites.</p>
+<button class="btn primary">View Work</button>
+<button class="btn outline">Hire Me</button>
+</div>
+<div class="circle">Sakshi</div>
+</section>
 
-    <!-- MAIN CONTENT -->
-    <main>
+<!-- ABOUT -->
+<section class="section"> <div style="display:flex;gap:40px;align-items:flex-start"> <!-- LEFT BLUE BOX --> <div style="background:#6c63ff;color:#fff;padding:40px;border-radius:12px;min-width:260px;text-align:center;font-weight:600;font-size:22px"> About Me </div> <!-- RIGHT CONTENT --> <div style="flex:1"> <h2 style="margin:0;font-size:32px;font-weight:700">About Me</h2> <p style="color:#161527;margin:5px 0 15px">Get to know me better</p> <h3 style="margin:10px 0;font-weight:700">WHO AM I ?</h3> <p style="color:#555;line-height:1.1"> Hi! I'm Sakshi Sharma, a passionate Front-End Developer focused on building clean and user-friendly experiences. </p> <!-- DETAILS --> <div style="margin-top:20px;line-height:1"> <p><b>NAME :</b> Sakshi Sharma</p> <p><b>AGE :</b> 21 Years</p> <p><b>Location :</b> New York, USA</p> <p><b>Email :</b> sharmasakshi2390@gmail.com</p> <p><b>Phone :</b> +1 (555) 123-4567</p> <p><b>Available :</b> Freelance & Full Time</p> </div> <!-- BUTTONS --> <div style="margin-top:20px"> <button class="btn primary">Download Resume</button> <button class="btn outline">Contact Me</button> </div> <!-- STATS --> <div style="display:flex;gap:40px;margin-top:30px"> <div><h3 style="color:#6c63ff;margin:0">30+</h3><p>Projects Completed</p></div> <div><h3 style="color:#6c63ff;margin:0">20+</h3><p>Happy Clients</p></div> <div><h3 style="color:#6c63ff;margin:0">3+</h3><p>Years Experience</p></div> <div><h3 style="color:#6c63ff;margin:0">5</h3><p>Awards Won</p></div> </div> </div> </div> </section>
 
-        <!-- ABOUT -->
-        <section id="about">
-            <h2>About Me</h2>
+<!-- SKILLS -->
+<section class="section">
+<h2 style="text-align:center;font-size:32px;font-weight:700">My Skills</h2>
+<p style="text-align:center;color:#666">Technologies I work with</p>
 
-            <img src="https://via.placeholder.com/150" alt="Profile Image">
+<div style="display:flex;gap:30px;margin-top:30px">
 
-            <p>
-                <p>
-                   I am a 21-year-old aspiring Full Stack Developer from India. I have a foundational understanding of HTML, CSS, and JavaScript, and I continue to strengthen my skills by building practical projects. I am also learning backend technologies step by step and exploring modern web development concepts.
-                </p>
-            </p>
-        </section>
+<div style="flex:1;background:#eef3ff;padding:25px;border-radius:12px">
+<h3>💻 Technical Skills</h3>
 
-        <hr>
+<div class="skill">HTML 95%<div class="bar"><div class="bar-fill" style="width:95%"></div></div></div>
+<div class="skill">CSS 90%<div class="bar"><div class="bar-fill" style="width:90%"></div></div></div>
+<div class="skill">JavaScript 80%<div class="bar"><div class="bar-fill" style="width:80%"></div></div></div>
+<div class="skill">React 75%<div class="bar"><div class="bar-fill" style="width:75%"></div></div></div>
+</div>
 
-        <!-- SKILLS -->
-        <section id="skills">
-            <h2>My Skills</h2>
-            <h3>Technical skills</h3>
-            <ul>
-                <li>HTML (Basics)</li>
-                <li>CSS (Basics)</li>
-                <li>JavaScript (Learning)</li>
-                <li>Git & GitHub</li>
-            </ul>
-        </section>
+<div style="flex:1;background:#eef3ff;padding:25px;border-radius:12px">
+<h3>🤝 Soft Skills</h3>
+<p>✔ Problem Solving</p>
+<p>✔ Communication</p>
+<p>✔ Teamwork</p>
+<p>✔ Time Management</p>
+</div>
 
-        <hr>
+</div>
+</section>
 
-        <!-- PROJECTS -->
-        <section id="projects">
-            <h2>My Project</h2>
+<!-- PROJECTS -->
+<section class="section">
 
-            <article>
-                <h3>Online Railway Reservation System</h3>
-                <p>
-                    Built using PHP and MySQL. This project supports real-time booking and simulates a railway reservation system.
-                </p>
-            </article>
+<h2 style="text-align:center;font-size:32px;font-weight:700">My Projects</h2>
+<p style="text-align:center;color:#888">Some of my recent work</p>
 
-        </section>
+<div style="text-align:center;margin:25px 0">
+<span class="filter">All</span>
 
-        <hr>
+<span class="filter">Web</span>
+<span class="filter">App</span>
+<span class="filter">Design</span>
+</div>
 
-        <!-- EDUCATION -->
-        <section id="education">
-            <h2>Education</h2>
+<div class="projects">
 
-            <ul>
-                <li>
-                    <strong>Bachelor of Computer Application (BCA) (2022-2025)</strong><br>
-                   Biyani Girls College - CGPA 7.6
-                <li>
-                   <strong>Senior Secondary (12th)</strong><br>
-                   Brightland Girls Senior Secondary School
-                </li>
+<div class="project-card">
+<div class="project-top" style="background:#5a5df0">E-Commerce Site</div>
+<div class="project-body">
+<p class="tag">WEB DEVELOPMENT</p>
+<h4>E-Commerce Website</h4>
+<p class="desc">Online shopping website with cart.</p>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JS</span></div>
+</div>
+</div>
 
-                <li>
-                   <strong>High School (10th)</strong><br>
-                   Brightland Girls Senior Secondary School
-                </li>
-            </ul>
+<div class="project-card">
+<div class="project-top" style="background:#1abc9c">Weather App</div>
+<div class="project-body">
+<p class="tag">APP</p>
+<h4>Weather App</h4>
+<p class="desc">Weather API based app.</p>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JS</span><span>API</span></div>
+</div>
+</div>
 
-        </section>
+<div class="project-card">
+<div class="project-top" style="background:#5a5df0">Blog Website</div>
+<div class="project-body">
+<p class="tag">WEB DEVELOPMENT</p>
+<h4>Personal Blog</h4>
+<div class="chips"><span>HTML</span><span>CSS</span><span>React</span></div>
+</div>
+</div>
 
-        <hr>
+<div class="project-card">
+<div class="project-top" style="background:#ff4d4d">Todo App</div>
+<div class="project-body">
+<p class="tag">APP</p>
+<h4>Task Manager</h4>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JS</span></div>
+</div>
+</div>
 
-        <!-- CERTIFICATIONS -->
-        <section>
-            <h2>Certifications</h2>
+<div class="project-card">
+<div class="project-top" style="background:#7b61ff">UI Design</div>
+<div class="project-body">
+<p class="tag">DESIGN</p>
+<h4>Mobile UI</h4>
+<div class="chips"><span>Figma</span><span>UI/UX</span></div>
+</div>
+</div>
 
-            <ul>
-                <li>
-                    Digital Skills & AI Fluency — Microsoft & Accenture (Sambhav Foundation)
-                </li>
+<div class="project-card">
+<div class="project-top" style="background:#0099cc">Portfolio</div>
+<div class="project-body">
+<p class="tag">WEB DEVELOPMENT</p>
+<h4>Portfolio Website</h4>
+<div class="chips"><span>HTML</span><span>CSS</span></div>
+</div>
+</div>
 
-                <li>
-                    Cloud Computing Trainee — ICT Academy (AWS EC2, S3, IAM)
-                </li>
+</div>
+</section>
 
-                <li>
-                    Data Visualization Intern — Saiket System (Excel, AI Tools)
-                </li>
-            </ul>
+<section class="section">
 
-        </section>
+<style>
+.edu-title{
+text-align:center;
+font-size:34px;
+font-weight:700;
+margin-bottom:5px;
+}
+.edu-sub{
+text-align:center;
+color:#888;
+margin-bottom:50px;
+}
 
-        <hr>
+.edu-timeline{
+position:relative;
+max-width:800px;
+margin:0 auto;
+padding-left:30px;
+border-left:3px solid #6c63ff;
+}
 
-        <!-- TOOLS -->
-        <section>
-            <h2>Tools & Technologies</h2>
-            <ul>
-                <li>VS Code</li>
-                <li>Git</li>
-                <li>GitHub</li>
-            </ul>
-        </section>
+.edu-item{
+position:relative;
+margin-bottom:45px;
+background:#fff;
+padding:25px 25px 25px 30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.07);
+}
 
-        <hr>
+.edu-item::before{
+content:"";
+position:absolute;
+left:-41px;
+top:28px;
+width:16px;
+height:16px;
+background:#fff;
+border:3px solid #6c63ff;
+border-radius:50%;
+}
 
-        <!-- SOFT SKILLS -->
-        <section>
-            <h2>Soft Skills</h2>
-            <ul>
-                <li>Communication</li>
-                <li>Teamwork</li>
-                <li>Problem Solving</li>
-                <li>Time Management</li>
-            </ul>
-        </section>
+.edu-year{
+display:inline-block;
+background:#eef2ff;
+color:#6c63ff;
+font-size:12px;
+padding:5px 12px;
+border-radius:20px;
+margin-bottom:10px;
+font-weight:600;
+}
 
-        <hr>
+.edu-degree{
+font-size:20px;
+font-weight:700;
+margin:5px 0;
+}
 
-        <!-- CONTACT -->
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: sharmasakshi2390@gmail.com</p>
-            <p>Location: Jaipur, Rajasthan, India</p>
+.edu-place{
+color:#6c63ff;
+font-weight:600;
+margin-bottom:8px;
+}
 
-            <p>
-                <a href="https://github.com/" target="_blank">GitHub</a>
-            </p>
-        </section>
+.edu-desc{
+color:#666;
+font-size:14px;
+line-height:1.5;
+}
+</style>
 
-    </main>
+<h2 class="edu-title">Education</h2>
+<p class="edu-sub">My academic background</p>
 
-    <hr>
+<div class="edu-timeline">
 
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Sakshi Sharma</p>
-    </footer>
+<div class="edu-item">
+<span class="edu-year">2019 - 2023</span>
+<h3 class="edu-degree">Bachelor of Science in Computer Science</h3>
+<p class="edu-place">New York University (NYU)</p>
+<p class="edu-desc">
+Graduated with honors. Focused on web development, data structures, and software engineering principles.
+</p>
+</div>
 
+<div class="edu-item">
+<span class="edu-year">2017 - 2019</span>
+<h3 class="edu-degree">High School Diploma</h3>
+<p class="edu-place">Lincoln High School, New York</p>
+<p class="edu-desc">
+Specialized in Mathematics and Computer Science. Actively participated in coding competitions and academic events.
+</p>
+</div>
+
+<div class="edu-item">
+<span class="edu-year">2023</span>
+<h3 class="edu-degree">React.js Certification</h3>
+<p class="edu-place">Udemy</p>
+<p class="edu-desc">
+Completed an advanced React course covering hooks, state management, API integration, and real-world projects.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+
+<style>
+.exp-title{
+text-align:center;
+font-size:34px;
+font-weight:700;
+margin-bottom:5px;
+}
+.exp-sub{
+text-align:center;
+color:#888;
+margin-bottom:50px;
+}
+
+.exp-timeline{
+position:relative;
+max-width:800px;
+margin:0 auto;
+padding-left:30px;
+border-left:3px solid #6c63ff;
+}
+
+.exp-item{
+position:relative;
+margin-bottom:45px;
+background:#fff;
+padding:25px 25px 25px 30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.07);
+}
+
+.exp-item::before{
+content:"";
+position:absolute;
+left:-41px;
+top:28px;
+width:16px;
+height:16px;
+background:#fff;
+border:3px solid #6c63ff;
+border-radius:50%;
+}
+
+.exp-year{
+display:inline-block;
+background:#eef2ff;
+color:#6c63ff;
+font-size:12px;
+padding:5px 12px;
+border-radius:20px;
+margin-bottom:10px;
+font-weight:600;
+}
+
+.exp-role{
+font-size:20px;
+font-weight:700;
+margin:5px 0;
+}
+
+.exp-company{
+color:#6c63ff;
+font-weight:600;
+margin-bottom:8px;
+}
+
+.exp-desc{
+color:#666;
+font-size:14px;
+line-height:1.5;
+}
+</style>
+
+<h2 class="exp-title">Work Experience</h2>
+<p class="exp-sub">My professional journey</p>
+
+<div class="exp-timeline">
+<div class="exp-item">
+<span class="exp-year">2024 - Present</span>
+<h3 class="exp-role">Frontend Developer</h3>
+<p class="exp-company">TechCorp Solutions</p>
+<p class="exp-desc">
+Working on modern responsive web applications using HTML, CSS, JavaScript, and React. Focused on performance optimization and clean UI design.
+</p>
+</div>
+
+<div class="exp-item">
+<span class="exp-year">2023</span>
+<h3 class="exp-role">Frontend Developer Intern</h3>
+<p class="exp-company">StartupXYZ</p>
+<p class="exp-desc">
+Assisted in developing user interfaces, fixing bugs, and improving website responsiveness. Gained hands-on experience with real-world projects.
+</p>
+</div>
+
+<div class="exp-item">
+<span class="exp-year">2022 - 2023</span>
+<h3 class="exp-role">Freelance Web Developer</h3>
+<p class="exp-company">Self-Employed</p>
+<p class="exp-desc">
+Delivered multiple client projects including portfolio websites and landing pages with responsive design and modern UI/UX practices.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<style>
+.test-title{
+text-align:center;
+font-size:34px;
+font-weight:700;
+margin-bottom:5px;
+}
+.test-sub{
+text-align:center;
+color:#888;
+margin-bottom:50px;
+}
+
+.test-container{
+display:flex;
+gap:25px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.test-card{
+background:#fff;
+padding:25px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.07);
+max-width:300px;
+text-align:center;
+}
+
+.stars{
+color:#f5b50a;
+margin-bottom:15px;
+font-size:18px;
+}
+
+.test-text{
+color:#555;
+font-size:14px;
+line-height:1.5;
+margin-bottom:15px;
+}
+
+.test-name{
+font-weight:700;
+}
+
+.test-role{
+color:#6c63ff;
+font-size:13px;
+}
+</style>
+
+<h2 class="test-title">Testimonials</h2>
+<p class="test-sub">What people say about me</p>
+
+<div class="test-container">
+
+<div class="test-card">
+<div class="stars">★★★★★</div>
+<p class="test-text">
+"Built our company website from scratch and delivered it ahead of schedule. The design was clean, modern, and exactly what we wanted. Highly recommended"
+</p>
+<p class="test-name">John Doe</p>
+<p class="test-role">CEO, TechCorp Inc.</p>
+</div>
+
+<div class="test-card">
+<div class="stars">★★★★★</div>
+<p class="test-text">
+"Working with them was a great experience. Very professional, communicative, and skilled.The website looks amazing and loads super fast!"
+</p>
+<p class="test-name">Jane Smith</p>
+<p class="test-role">Marketing Manager, StartupXYZ</p>
+</div>
+
+<div class="test-card">
+<div class="stars">★★★★★</div>
+<p class="test-text">
+"They have a great eye for design and writes very clean code. Our e-commerce sales increased by 40% after the redesign. Outstanding work!"
+</p>
+<p class="test-name">Mike Brown</p>
+<p class="test-role">Owner, ShopEasy</p>
+</div>
+</div>
+  
+<title>Contact</title>
+
+<style>
+body{font-family:'Segoe UI',sans-serif;margin:0;background:#f4f6fb}
+
+/* SECTION */
+.section{padding:60px}
+.title{text-align:center;font-size:32px;font-weight:700}
+.sub{text-align:center;color:#888;margin-bottom:40px}
+
+/* LAYOUT */
+.contact-wrap{
+display:flex;
+gap:40px;
+justify-content:center;
+}
+
+/* LEFT */
+.left{
+width:350px;
+}
+.info-box{
+background:#fff;
+padding:15px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+margin-bottom:15px;
+}
+.socials span{
+border:1px solid #6c63ff;
+padding:6px 12px;
+border-radius:20px;
+margin-right:8px;
+font-size:13px;
+color:#6c63ff;
+}
+
+/* RIGHT FORM */
+.form{
+background:#fff;
+padding:25px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.07);
+width:500px;
+}
+
+.row{display:flex;gap:15px}
+input,textarea,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+textarea{height:120px}
+
+button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#6c63ff;
+color:#fff;
+font-weight:600;
+cursor:pointer;
+}
+
+/* FOOTER */
+.footer{
+background:#1e2a3a;
+color:#ccc;
+padding:40px 60px;
+margin-top:40px;
+}
+
+.footer-grid{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.footer h3{color:#fff}
+.footer p{font-size:14px;color:#aaa}
+
+.footer ul{list-style:none;padding:0}
+.footer li{margin:8px 0}
+
+.bottom{
+border-top:1px solid #444;
+margin-top:20px;
+padding-top:15px;
+display:flex;
+justify-content:space-between;
+font-size:13px;
+}
+
+.top-btn{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#6c63ff;
+color:#fff;
+padding:10px 14px;
+border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="section">
+<h2 class="title">Contact Me</h2>
+<p class="sub">Let’s work together!</p>
+
+<div class="contact-wrap">
+
+<!-- LEFT -->
+<div class="left">
+<h3>Get In Touch</h3>
+<p style="color:#666">Feel free to reach out anytime.</p>
+
+<div class="info-box"><b>Location</b><br>New York, USA</div>
+<div class="info-box"><b>Email</b><br>sharmasakshi2390@gmail.com</div>
+<div class="info-box"><b>Phone</b><br>+1 (555) 123-4567</div>
+<div class="info-box"><b>Working Hours</b><br>Mon - Fri: 9AM - 6PM</div>
+
+<div class="socials" style="margin-top:10px">
+<span>GitHub</span>
+<span>LinkedIn</span>
+<span>Twitter</span>
+<span>Dribbble</span>
+</div>
+</div>
+
+<!-- RIGHT -->
+<div class="form">
+<h3>Send Me a Message</h3>
+
+<div class="row">
+<input placeholder="First Name">
+<input placeholder="Last Name">
+</div>
+
+<input placeholder="Email Address">
+<input placeholder="Phone Number">
+
+<select>
+<option>Select a subject</option>
+</select>
+
+<textarea placeholder="Tell me about your project..."></textarea>
+
+<button>Send Message ✉</button>
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="footer-grid">
+
+<div>
+<h3>Sakshi Sharma</h3>
+<p>Front-End Developer passionate about building great web experiences.</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<ul>
+<li>Home</li>
+<li>About</li>
+<li>Projects</li>
+<li>Contact</li>
+</ul>
+</div>
+
+<div>
+<h3>Services</h3>
+<ul>
+<li>Web Design</li>
+<li>Web Development</li>
+<li>UI/UX Design</li>
+<li>Responsive Design</li>
+</ul>
+</div>
+
+<div>
+<h3>Follow Me</h3>
+<ul>
+<li>GitHub</li>
+<li>LinkedIn</li>
+<li>Twitter</li>
+<li>Dribbble</li>
+</ul>
+</div>
+
+</div>
+
+<div class="bottom">
+<span>© 2024 Sakshi Sharma. All Rights Reserved.</span>
+<span>Designed & Built with ❤️ using HTML & CSS</span>
+</div>
+
+</footer>
+
+<div class="top-btn">↑ Top</div>
+<script src="script.js"></script>
 </body>
 </html>

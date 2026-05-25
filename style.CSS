@@ -1,0 +1,30 @@
+body{
+  font-family: Arial, sans-serif;
+  margin:0;
+  background:#f5f6fa;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 40px;
+  background:#fff;
+}
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px;
+}
+
+.btn{
+  padding:10px 20px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.primary{
+  background:#6c63ff;
+  color:#fff;
+}
